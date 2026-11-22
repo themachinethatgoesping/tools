@@ -6,7 +6,7 @@
 project(
     'fast_float', ['cpp'],
     default_options: ['cpp_std=c++26'],
-    version: '8.3.3',
+    version: '8.4.0',
 )
 
 fast_float_include = include_directories('include')
