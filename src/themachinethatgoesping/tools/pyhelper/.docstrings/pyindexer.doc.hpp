@@ -53,7 +53,9 @@ R"doc(Construct a new Py Indexer object   * Allow for negative indexing
 (starting from the stop of the container)
 
 Args:
-    vector_size: Size of the vector to be indexed)doc";
+    vector_size: Size of the vector to be indexed
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_PyIndexer_3 =
 R"doc(Construct a new Py Indexer object Allow for negative indexing
@@ -64,7 +66,9 @@ Args:
     vector_size: Size of the vector to be indexed
     start: Start index of the slice
     stop: Stop index of the slice
-    step: Step size of the slice)doc";
+    step: Step size of the slice
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_PyIndexer_4 =
 R"doc(Construct a new Py Indexer object Allow for negative indexing
@@ -73,7 +77,9 @@ R"doc(Construct a new Py Indexer object Allow for negative indexing
 
 Args:
     vector_size: Size of the vector to be indexed
-    slice: PyIndexer::Slice structure (contains, start, stop, step))doc";
+    slice: PyIndexer::Slice structure (contains, start, stop, step)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_PyRangeIterator = R"doc(Simple iterator class to allow for range-based for loops)doc";
 
@@ -91,7 +97,9 @@ Args:
     rhs: 
 
 Returns:
-    true false)doc";
+    true false
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_PyRangeIterator_step = R"doc()doc";
 
@@ -106,12 +114,14 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -120,7 +130,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_from_stream = R"doc()doc";
 
@@ -128,6 +140,7 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -136,22 +149,26 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_printer = R"doc()doc";
 
@@ -163,15 +180,17 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_Slice_to_stream = R"doc()doc";
 
@@ -179,23 +198,29 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_begin
 R"doc(Get the begin iterator (for range-based for loops)
 
 Returns:
-    PyRangeIterator)doc";
+    PyRangeIterator
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_end =
 R"doc(Get the stop iterator (for range-based for loops)
 
 Returns:
-    PyRangeIterator)doc";
+    PyRangeIterator
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -204,7 +229,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_from_stream =
 R"doc(Return a PyIndexer read from a binary stream
@@ -213,7 +240,9 @@ Args:
     is: input stream
 
 Returns:
-    PyIndexer)doc";
+    PyIndexer
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_index_max = R"doc(the maximum index of the slice (_vector_size - 1 if not sliced))doc";
 
@@ -232,6 +261,7 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_info_
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -240,7 +270,9 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_is_slice = R"doc(is this a slice?)doc";
 
@@ -251,22 +283,26 @@ Args:
     index: (python style) index of the element (can be negative)
 
 Returns:
-    size_t)doc";
+    size_t
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_printer =
 R"doc(Print function, needs __CLASSHELPER_DEFAULT_PRINTING_FUNCTIONS__ macro
@@ -276,13 +312,17 @@ Args:
     float_precision: Precision of floating point numbers
 
 Returns:
-    classhelper::ObjectPrinter)doc";
+    classhelper::ObjectPrinter
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_reset =
 R"doc(Reset the indexer (deactivates slicing)
 
 Args:
-    vector_size: Size of the vector to be indexed)doc";
+    vector_size: Size of the vector to be indexed
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_reset_2 =
 R"doc(Reset the indexer (set up new slicing)
@@ -291,26 +331,34 @@ Args:
     vector_size: Size of the vector to be indexed
     start: Start index of the slice
     stop: Stop index of the slice
-    step: Step size of the slice)doc";
+    step: Step size of the slice
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_reset_3 =
 R"doc(Reset the indexer (set up new slicing)
 
 Args:
     vector_size: Size of the vector to be indexed
-    slice: PyIndexer::Slice structure (contains, start, stop, step))doc";
+    slice: PyIndexer::Slice structure (contains, start, stop, step)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_reversed =
 R"doc(Get a reversed PyIndexer object
 
 Returns:
-    PyIndexer)doc";
+    PyIndexer
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_set_slice_indexing =
 R"doc(Setup slice indexing after construction
 
 Args:
-    slice: PyIndexer::Slice structure (contains, start, stop, step))doc";
+    slice: PyIndexer::Slice structure (contains, start, stop, step)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_set_slice_indexing_2 =
 R"doc(Setup slice indexing after construction
@@ -318,7 +366,9 @@ R"doc(Setup slice indexing after construction
 Args:
     start: Start index of the slice
     stop: Stop index of the slice
-    step: Step size of the slice)doc";
+    step: Step size of the slice
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_size = R"doc()doc";
 
@@ -326,15 +376,17 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_slice
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_to_slice = R"doc()doc";
 
@@ -342,7 +394,9 @@ static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_to_st
 R"doc(Write a PyIndexer to a binary stream
 
 Args:
-    os: output stream)doc";
+    os: output stream
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_pyhelper_PyIndexer_vector_size = R"doc(the size of the vector to be indexed)doc";
 

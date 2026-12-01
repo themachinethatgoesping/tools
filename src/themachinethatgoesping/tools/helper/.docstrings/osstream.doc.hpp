@@ -47,18 +47,16 @@ std::string. Drop-in replacement for std::ostringstream in
 serialization code.
 
 Usage:
-  std::string result;
-  osstream os(result); obj.to_stream(os); return result;  // NRVO,
-  zero copies)doc";
+  std::string result; osstream os(result); obj.to_stream(os); return
+  result;  // NRVO, zero copies)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_osstream_osstream = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_string_output_buf =
 R"doc(std::streambuf implementation that writes into a caller-owned
-    std::string.
-Supports seekp/tellp for serialization code that uses two-pass write
-patterns (e.g. writing placeholder values, then seeking back to fill
-them in).)doc";
+std::string. Supports seekp/tellp for serialization code that uses
+two-pass write patterns (e.g. writing placeholder values, then seeking
+back to fill them in).)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_string_output_buf_buffer = R"doc()doc";
 

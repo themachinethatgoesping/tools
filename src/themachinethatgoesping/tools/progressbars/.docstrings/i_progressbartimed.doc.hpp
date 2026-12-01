@@ -43,9 +43,12 @@
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBarTimed =
 R"doc(This is a generic (abstract) class for progress bars.
+
 Usage: call init() and close() to initialize and finalize the progress
        bar.
+
 Then call set_progress() or tick() to update the progress bar.
+
 set_postfix() can be used to set a postfix message.
 
 The above name functions are guarded by a timer (100ms). The timer is

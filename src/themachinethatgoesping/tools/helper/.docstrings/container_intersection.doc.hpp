@@ -49,8 +49,11 @@ static const char *mkd_doc_themachinethatgoesping_tools_helper_Range_contains = 
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_Range_intersection =
 R"doc(Get the intersection of this range with another
+
 Returns:
-    The overlapping range, or an empty range if no overlap)doc";
+    The overlapping range, or an empty range if no overlap
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_Range_is_valid = R"doc(Check if range is valid (min <= max))doc";
 
@@ -59,6 +62,39 @@ static const char *mkd_doc_themachinethatgoesping_tools_helper_Range_max = R"doc
 static const char *mkd_doc_themachinethatgoesping_tools_helper_Range_min = R"doc(Minimum value of the range (inclusive))doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_Range_overlaps = R"doc(Check if this range overlaps with another)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_helper_cut_to_shared_sections =
+R"doc(Cut containers to their shared/intersecting ranges
+
+This function takes multiple sorted containers and returns new
+containers containing only the values that fall within ranges shared
+by all input containers. Gaps in any container (values more than
+max_gap apart) cause the shared range to be split.
+
+Args:
+    containers: Vector of containers, each must be sorted in ascending
+                order
+    max_gap: Maximum allowed gap between consecutive values in any
+             container. If <= 0 or NaN, defaults to only considering
+             container boundaries.
+
+Template Args:
+    T: Container type (must support .size() and element access,
+       contain floating point values)
+
+Returns:
+    std::vector<xt::xtensor<value_type, 1>> Vector of containers cut
+    to shared ranges
+
+Note:
+    All containers must be sorted in ascending order. Behavior is
+    undefined for unsorted input.
+
+Note:
+    The returned containers maintain the original order but only
+    include values that fall within the shared ranges.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_get_sections =
 R"doc(Extract continuous sections from a sorted container, splitting at gaps
@@ -78,10 +114,41 @@ Template Args:
 
 Returns:
     std::vector<Range<value_type>> Vector of ranges representing
-        continuous sections
+    continuous sections
 
-@note The data must be sorted in ascending order. Behavior is
-undefined for unsorted input.)doc";
+Note:
+    The data must be sorted in ascending order. Behavior is undefined
+    for unsorted input.
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_helper_get_shared_section_indices =
+R"doc(Get indices of values that fall within the shared sections
+
+This function takes multiple sorted containers and returns indices
+into each container for values that fall within ranges shared by all
+input containers.
+
+Args:
+    containers: Vector of containers, each must be sorted in ascending
+                order
+    max_gap: Maximum allowed gap between consecutive values in any
+             container. If <= 0 or NaN, defaults to only considering
+             container boundaries.
+
+Template Args:
+    T: Container type (must support .size() and element access,
+       contain floating point values)
+
+Returns:
+    std::vector<xt::xtensor<size_t, 1>> Vector of index arrays, one
+    per input container
+
+Note:
+    All containers must be sorted in ascending order. Behavior is
+    undefined for unsorted input.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_get_shared_section_values =
 R"doc(Get values that fall within the shared sections (flattened)
@@ -104,10 +171,13 @@ Template Args:
 
 Returns:
     xt::xtensor<value_type, 1> Sorted unique values from all
-       containers within shared sections
+    containers within shared sections
 
-@note All containers must be sorted in ascending order. Behavior is
-undefined for unsorted input.)doc";
+Note:
+    All containers must be sorted in ascending order. Behavior is
+    undefined for unsorted input.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_get_shared_sections =
 R"doc(Find the intersection of sections from multiple containers
@@ -130,10 +200,13 @@ Template Args:
 
 Returns:
     std::vector<Range<value_type>> Vector of ranges where all
-        containers have overlapping data
+    containers have overlapping data
 
-@note All containers must be sorted in ascending order. Behavior is
-undefined for unsorted input.)doc";
+Note:
+    All containers must be sorted in ascending order. Behavior is
+    undefined for unsorted input.
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

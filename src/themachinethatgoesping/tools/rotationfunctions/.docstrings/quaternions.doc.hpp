@@ -41,7 +41,42 @@
 #endif
 
 
+static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_adapt_eigen_to_xtensor =
+R"doc(View a row-major Eigen [n, 3] matrix as an [n, 3] xtensor (zero copy).
+
+The matrix must be row-major and outlive the returned view.
+
+Args:
+    xyz: row-major Eigen [n, 3] matrix
+
+Template Args:
+    t_float: floating point type
+
+Returns:
+    xtensor view sharing storage with ``xyz``
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_adapt_xtensor_to_eigen =
+R"doc(View a row-major [n, 3] xtensor as an Eigen matrix (zero copy).
+
+The returned Eigen::Map shares storage with ``xyz,`` so writes through
+it modify the xtensor directly. Handy to run batched Eigen
+(quaternion) vector math and write the result straight into an xtensor
+output buffer without extra copies.
+
+Args:
+    xyz: row-major [n, 3] xtensor
+
+Template Args:
+    t_float: floating point type
+
+Returns:
+    Eigen::Map sharing storage with ``xyz``
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_adapt_xtensor_to_eigen_2 =
 R"doc(Const (read-only) overload of adapt_xtensor_to_eigen.
 
 Args:
@@ -51,7 +86,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    read-only Eigen::Map sharing storage with ``xyz``)doc";
+    read-only Eigen::Map sharing storage with ``xyz``
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_get_quaternion_from_vector =
 R"doc(Create a quaternion that stores a 3D vector (x, y, z) in its imaginary
@@ -67,7 +104,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    quaternion [w, x, y, z])doc";
+    quaternion [w, x, y, z]
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_get_quaternion_from_vector_2 =
 R"doc(Create a quaternion that stores a 3D vector (x, y, z) in its imaginary
@@ -81,13 +120,17 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    quaternion [w, x, y, z])doc";
+    quaternion [w, x, y, z]
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_get_quaternion_wxyz =
 R"doc(Extract [w, x, y, z] as a std::vector from a quaternion.
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_rpy =
 R"doc(Create an Eigen quaternion by rotating roll (X), pitch (Y) and yaw
@@ -101,7 +144,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    EigenQuaternion<t_float>)doc";
+    EigenQuaternion<t_float>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_rpy_2 =
 R"doc(Create an Eigen quaternion by rotating roll (X), pitch (Y) and yaw
@@ -117,7 +162,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    EigenQuaternion<t_float>)doc";
+    EigenQuaternion<t_float>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_rpy_3 =
 R"doc(Vectorized: create quaternions from roll/pitch/yaw triplets.
@@ -127,7 +174,9 @@ Args:
     input_in_degrees: if true, inputs are degrees; otherwise radians
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_rpy_4 =
 R"doc(Vectorized: create quaternions from separate roll/pitch/yaw vectors.
@@ -139,7 +188,9 @@ Args:
     input_in_degrees: if true, inputs are degrees; otherwise radians
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_ypr =
 R"doc(Create an Eigen quaternion by rotating yaw (Z), pitch (Y) and roll
@@ -153,7 +204,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    EigenQuaternion<t_float>)doc";
+    EigenQuaternion<t_float>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_ypr_2 =
 R"doc(Create an Eigen quaternion by rotating yaw (Z), pitch (Y) and roll
@@ -169,7 +222,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    EigenQuaternion<t_float>)doc";
+    EigenQuaternion<t_float>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_ypr_3 =
 R"doc(Vectorized: create quaternions from yaw/pitch/roll triplets.
@@ -179,7 +234,9 @@ Args:
     input_in_degrees: if true, inputs are degrees; otherwise radians
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_quaternion_from_ypr_4 =
 R"doc(Vectorized: create quaternions from separate yaw/pitch/roll vectors.
@@ -191,7 +248,9 @@ Args:
     input_in_degrees: if true, inputs are degrees; otherwise radians
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_rotateXYZ =
 R"doc(Rotate a 3D vector (x, y, z) by quaternion q.
@@ -200,7 +259,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    rotated vector)doc";
+    rotated vector
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_rotateXYZ_2 =
 R"doc(Rotate a quaternion-encoded vector v by quaternion q.
@@ -209,7 +270,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    rotated vector)doc";
+    rotated vector
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_rotateXYZ_3 =
 R"doc(Vectorized: rotate a single vector by each quaternion in a batch.
@@ -224,7 +287,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    [n, 3] tensor; row i is quaternions[i] applied to (x, y, z))doc";
+    [n, 3] tensor; row i is quaternions[i] applied to (x, y, z)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_rpy_from_quaternion =
 R"doc(Convert quaternion to roll, pitch, yaw.
@@ -240,7 +305,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    {roll, pitch, yaw})doc";
+    {roll, pitch, yaw}
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_rpy_from_quaternion_2 =
 R"doc(Vectorized: convert quaternions to roll/pitch/yaw.
@@ -250,7 +317,9 @@ Args:
     output_to_degrees: if true, outputs are degrees; otherwise radians
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_ypr_from_quaternion =
 R"doc(Convert quaternion to yaw, pitch, roll.
@@ -266,7 +335,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    {yaw, pitch, roll})doc";
+    {yaw, pitch, roll}
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_ypr_from_quaternion_2 =
 R"doc(Vectorized: convert quaternions to yaw/pitch/roll.
@@ -276,7 +347,9 @@ Args:
     output_to_degrees: if true, outputs are degrees; otherwise radians
 
 Template Args:
-    t_float: floating point type)doc";
+    t_float: floating point type
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

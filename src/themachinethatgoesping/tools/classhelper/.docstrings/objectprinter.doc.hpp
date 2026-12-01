@@ -44,52 +44,67 @@
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter =
 R"doc(Class that allows for easy pretty printing of class members
 usage:
- 1. Implement a __printer__ function as public class member this
-    function should return a ObjectPrinter object. Register all,
-    values, containers, objects that are to be printed.
- 2. Add the __CLASSHELPER_DEFAULT_PRINTING_FUNCTIONS__ macro to the
-    public functions. This macro implements std::string info_string()
-    and print(std::ostream) functions using the
-object printer
- 3. Add the __PYCLASS_DEFAULT_PRINTING__ to the python module
-    defintion. This macro implements __str__(), __repr__(),
-    info_string() and print() as python functions)doc";
+1. Implement a __printer__ function as public class member this
+   function should return a
+ObjectPrinter object. Register all, values, containers, objects that
+are to be printed.
+
+2. Add the __CLASSHELPER_DEFAULT_PRINTING_FUNCTIONS__ macro to the
+   public functions.
+
+This macro implements std::string info_string() and
+print(std::ostream) functions using the object printer
+3. Add the __PYCLASS_DEFAULT_PRINTING__ to the python module
+   defintion. This macro implements
+__str__(), __repr__(), info_string() and print() as python functions)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_ObjectPrinter =
 R"doc(Construct a new Object Printer object
 
 Args:
     float_precision: default 2, set number of digits for floating
-                     point values)doc";
+                     point values
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_ObjectPrinter_2 =
 R"doc(Construct a new Object Printer object
 
 Args:
-    name: name of the class that is to be printed)doc";
+    name: name of the class that is to be printed
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_append =
 R"doc(Append the fields of an existing object printer
 
 Args:
-    printer: printer to be appended)doc";
+    printer: printer to be appended
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_class_name =
 R"doc(Get the registered name of the object
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_create_str =
 R"doc(Create an info_string from the registered values/sections
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_field_types = R"doc(variable types)doc";
 
@@ -99,8 +114,8 @@ static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinte
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -109,7 +124,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_from_stream = R"doc()doc";
 
@@ -117,6 +134,7 @@ static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinte
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -125,7 +143,9 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_lines = R"doc(first line is typically the field value)doc";
 
@@ -134,15 +154,17 @@ static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinte
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_printer = R"doc()doc";
 
@@ -157,7 +179,9 @@ Args:
          is appended)
 
 Template Args:
-    t_value: integer or floating point)doc";
+    t_value: integer or floating point
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_enum =
 R"doc(register an enumeration for printing
@@ -170,7 +194,9 @@ Args:
          is appended)
 
 Template Args:
-    t_value: enumerator)doc";
+    t_value: enumerator
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_enum_string = R"doc()doc";
 
@@ -191,7 +217,9 @@ Args:
     pos: The position to register the value at (default is -1).
 
 Template Args:
-    t_value: The type of the optional value.)doc";
+    t_value: The type of the optional value.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_section =
 R"doc(register a section break for printing
@@ -200,7 +228,9 @@ Args:
     name: name of the following section
     underliner: character used to underline the section name
     pos: position where the value is registers (if negative, the value
-         is appended))doc";
+         is appended)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_string =
 R"doc(register a formatted string field for printing
@@ -212,7 +242,9 @@ Args:
     pos: position where the value is registers (if negative, the value
          is appended)
     max_visible_elements: maximum of chars that are printed (if 0, all
-                          elements are printed))doc";
+                          elements are printed)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_string_with_delimiters =
 R"doc(register a formatted string field for printing, with delimiters
@@ -226,7 +258,9 @@ Args:
     pos: position where the value is registers (if negative, the value
          is appended)
     max_visible_elements: maximum of chars that are printed (if 0, all
-                          elements are printed))doc";
+                          elements are printed)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_table =
 R"doc(register an aligned table (grid of strings) for printing
@@ -248,7 +282,9 @@ Args:
                Handy to keep a units/explanation column with few, wide
                records.
     pos: position where the table is registered (if negative, it is
-         appended))doc";
+         appended)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_value =
 R"doc(register a single integer of floating point value for printing
@@ -261,7 +297,9 @@ Args:
          is appended)
 
 Template Args:
-    t_value: double or floating point)doc";
+    t_value: double or floating point
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_register_value_bytes =
 R"doc(register a single integer of floating point value for printing The
@@ -272,7 +310,9 @@ Args:
     name: name of the variable
     value: value of the variable in bytes
     pos: position where the value is registers (if negative, the value
-         is appended))doc";
+         is appended)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_remove_sections = R"doc(Remove all existing sections)doc";
 
@@ -298,15 +338,17 @@ static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinte
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_to_stream = R"doc()doc";
 
@@ -317,7 +359,9 @@ Args:
     line: input string
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_ObjectPrinter_value_infos = R"doc(additional info (printed in []))doc";
 

@@ -48,6 +48,14 @@ Template Args:
     XType:: type of the x values (must be floating point)
     YType:: type of the y values (must be floating point))doc";
 
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_4 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_5 = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_LinearInterpolator = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_LinearInterpolator_2 = R"doc()doc";
@@ -55,14 +63,16 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_Line
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_class_name = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -71,7 +81,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_from_stream = R"doc()doc";
 
@@ -79,6 +91,7 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_Line
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -87,17 +100,22 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_interpolate_pair =
 R"doc(Interpolate: Interpolate interpolation between two values
+
 Args:
     target_x:: the target point [0.0 - 1.0]
     y1: : first y value (target_x = 0)
     y2: : second value (target_x = 01) between)
 
 Returns:
-    Interpolated value for target position)doc";
+    Interpolated value for target position
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_operator_eq = R"doc()doc";
 
@@ -106,29 +124,33 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_Line
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_LinearInterpolator_to_stream = R"doc()doc";
 

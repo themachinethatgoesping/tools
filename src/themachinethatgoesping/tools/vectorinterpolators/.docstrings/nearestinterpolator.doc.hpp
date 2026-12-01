@@ -48,6 +48,46 @@ Template Args:
     XType:: type of the x values (must be floating point)
     YType:: type of the y values (must be floating point))doc";
 
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_4 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_5 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_6 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_7 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_8 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_9 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_10 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_11 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_12 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_13 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_14 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_15 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_16 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_17 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_18 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_19 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_20 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_21 = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_NearestInterpolator = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_NearestInterpolator_2 =
@@ -59,19 +99,23 @@ Args:
        size as Y!
     Y: Y vector; must be unique and sorted in ascending order. same
        size as X!
-    extrapolation_mode: extrapolation mode (nearest or fail))doc";
+    extrapolation_mode: extrapolation mode (nearest or fail)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_class_name = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -80,7 +124,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_from_stream = R"doc()doc";
 
@@ -88,6 +134,7 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_Near
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -96,17 +143,22 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_interpolate_pair =
 R"doc(Interpolate interpolation between two values
+
 Args:
     target_x:: the target point [0.0 - 1.0]
     y1: : first y value (target_x = 0)
     y2: : second value (target_x = 01) between)
 
 Returns:
-    Interpolated value for target position)doc";
+    Interpolated value for target position
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_operator_eq = R"doc()doc";
 
@@ -115,29 +167,33 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_Near
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_NearestInterpolator_to_stream = R"doc()doc";
 

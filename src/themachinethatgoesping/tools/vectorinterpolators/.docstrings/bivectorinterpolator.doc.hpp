@@ -52,13 +52,17 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVe
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_class_name =
 R"doc(Get the interpolator name (for debugging)
 
 Returns:
-    std::string_view)doc";
+    std::string_view
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_clear = R"doc()doc";
 
@@ -70,8 +74,8 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVe
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -80,7 +84,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_from_stream = R"doc()doc";
 
@@ -92,7 +98,9 @@ R"doc(Get the currently set extrapolation mode
 Returns:
     :py:class:`t_extr_mode
     <themachinethatgoesping.tools.vectorinterpolators.t_extr_mode>`
-    object (enumerator) that describes the extrapolation mode)doc";
+    object (enumerator) that describes the extrapolation mode
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_get_row_coordinates = R"doc()doc";
 
@@ -100,6 +108,7 @@ static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVe
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -108,7 +117,9 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_insert_row = R"doc()doc";
 
@@ -120,7 +131,9 @@ Args:
                corrsponding y value
 
 Returns:
-    corresponding y value)doc";
+    corresponding y value
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_operator_call_2 =
 R"doc(get interpolated y values for given x targets (vectorized call)
@@ -130,22 +143,26 @@ Args:
                corrsponding y value
 
 Returns:
-    corresponding y value)doc";
+    corresponding y value
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_printer =
 R"doc(return a printer object
@@ -154,7 +171,9 @@ Args:
     float_precision: number of digits for floating point numbers
 
 Returns:
-    classhelper::ObjectPrinter)doc";
+    classhelper::ObjectPrinter
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_row_coordinates = R"doc()doc";
 
@@ -165,21 +184,25 @@ Args:
     extrapolation_mode: :py:class:`t_extr_mode <themachinethatgoesping
                         .tools.vectorinterpolators.t_extr_mode>`
                         object (enumerator) that describes the
-                        extrapolation mode)doc";
+                        extrapolation mode
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_size = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_vectorinterpolators_BiVectorInterpolator_to_stream = R"doc()doc";
 

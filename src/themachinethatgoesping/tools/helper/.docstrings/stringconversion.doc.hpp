@@ -58,7 +58,11 @@ Template Args:
     t_float: : double or float
 
 Returns:
-    double)doc";
+    double
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_helper_string_to_floattype_vector = R"doc()doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

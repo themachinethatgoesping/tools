@@ -43,6 +43,7 @@
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_ProgressIndicator =
 R"doc(Text based ProgressBar that uses the indicators library.
+
 (https://github.com/p-ranav/indicators)
 
 This class is based in I_ProgressBarTimed such that the callbacks are

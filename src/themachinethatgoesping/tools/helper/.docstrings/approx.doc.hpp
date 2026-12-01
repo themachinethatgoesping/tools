@@ -54,7 +54,9 @@ Template Args:
     t_float: floating point type
 
 Returns:
-    true/false)doc";
+    true/false
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_approx_complex = R"doc()doc";
 

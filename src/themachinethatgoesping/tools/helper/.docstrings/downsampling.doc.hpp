@@ -73,8 +73,11 @@ Template Args:
 Returns:
     xt::xtensor<size_t, 1> containing indices of values to keep
 
-@note The data must be sorted in ascending order. Behavior is
-undefined for unsorted input.)doc";
+Note:
+    The data must be sorted in ascending order. Behavior is undefined
+    for unsorted input.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_get_value_downsampling =
 R"doc(Downsample a sorted data container and return the downsampled values
@@ -105,11 +108,14 @@ Template Args:
 
 Returns:
     xt::xtensor<value_type, 1> containing the downsampled values at
-       exact intervals, where value_type is determined from the input
-       container (e.g., float for vector<float>)
+    exact intervals, where value_type is determined from the input
+    container (e.g., float for vector<float>)
 
-@note The data must be sorted in ascending order. Behavior is
-undefined for unsorted input.)doc";
+Note:
+    The data must be sorted in ascending order. Behavior is undefined
+    for unsorted input.
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

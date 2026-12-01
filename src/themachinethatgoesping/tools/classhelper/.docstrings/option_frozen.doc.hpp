@@ -47,6 +47,153 @@ hex literal.)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_DefaultUnknownFormatter_format = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_OptionFrozen = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_OptionFrozen_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_OptionFrozen_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_alt_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_alt_name_safe = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_alt_names = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_count = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_enum_contains = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_find_index = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_from_stream = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_has_duplicate_strings = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_make_enum_to_alt_name_pairs = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_make_enum_to_name_pairs = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_make_frozen_string = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_make_name_to_enum_pairs = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_name_safe = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_names = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_T0 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_basic_string = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_bool = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_eq_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_eq_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_eq_4 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_operator_std_underlying_type_type = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_set = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_set_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_set_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_to_alt_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_to_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_to_stream = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_to_value = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_type_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_underlying_values = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_value = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_OptionFrozen_values = R"doc()doc";
+
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop
 #endif

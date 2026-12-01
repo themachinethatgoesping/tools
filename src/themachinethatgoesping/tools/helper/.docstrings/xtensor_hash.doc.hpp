@@ -51,7 +51,9 @@ Template Args:
     T: 
 
 Returns:
-    std::size_t)doc";
+    std::size_t
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

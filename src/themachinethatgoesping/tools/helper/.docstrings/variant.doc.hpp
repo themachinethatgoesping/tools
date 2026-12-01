@@ -41,9 +41,9 @@
 #endif
 
 
-static const char *mkd_doc_themachinethatgoesping_tools_helper_make_overload = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_tools_helper = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_tools_helper_make_overload_2 = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_tools_helper_make_overload = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_visit_variant = R"doc()doc";
 

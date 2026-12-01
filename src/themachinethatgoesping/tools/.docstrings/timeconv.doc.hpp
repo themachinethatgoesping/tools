@@ -44,24 +44,31 @@
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_datestring_to_unixtime =
 R"doc(Parses a date/time string to a UNIX timestamp using the specified
 format.
+
 Args:
     DateString: Date/time string to parse
     format: Format string (default: "%z__%d-%m-%Y__%H:%M:%S")
 
 Returns:
-    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z))doc";
+    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_timepoint_to_unixtime =
 R"doc(Converts a std::chrono::system_clock::time_point to a UNIX timestamp
 (seconds since epoch, UTC).
+
 Args:
     TimePoint: Time point to convert
 
 Returns:
-    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z))doc";
+    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_unixtime_to_datestring =
 R"doc(Converts a UNIX timestamp to a formatted date/time string.
+
 Args:
     unixtime: UNIX timestamp as double (seconds since
               1970-01-01T00:00:00Z)
@@ -70,40 +77,52 @@ Args:
     format: Format string (default: "%z__%d-%m-%Y__%H:%M:%S")
 
 Returns:
-    Formatted date/time string)doc";
+    Formatted date/time string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_unixtime_to_timepoint =
 R"doc(Converts a UNIX timestamp (seconds since epoch, UTC) to a
 std::chrono::system_clock::time_point.
+
 Args:
     unixtime: UNIX timestamp as double (seconds since
               1970-01-01T00:00:00Z)
 
 Returns:
-    Corresponding std::chrono::system_clock::time_point)doc";
+    Corresponding std::chrono::system_clock::time_point
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_unixtime_to_windows_filetime =
 R"doc(Converts a UNIX timestamp to Windows FILETIME (high/low 32-bit
 values).
+
 Args:
     unixtime: UNIX timestamp as double (seconds since
               1970-01-01T00:00:00Z)
 
 Returns:
-    Pair of high and low 32-bit FILETIME values)doc";
+    Pair of high and low 32-bit FILETIME values
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_windows_filetime_to_unixtime =
 R"doc(Converts Windows FILETIME (high/low 32-bit values) to UNIX timestamp.
+
 Args:
     highDateTime: High 32 bits of FILETIME
     lowDateTime: Low 32 bits of FILETIME
 
 Returns:
-    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z))doc";
+    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_timeconv_year_month_day_to_unixtime =
 R"doc(Converts a calendar date (year, month, day) and optional microseconds
 to a UNIX timestamp.
+
 Args:
     year: Year (e.g. 2024)
     month: Month (1-12)
@@ -111,7 +130,9 @@ Args:
     micro_seconds: Optional microseconds to add
 
 Returns:
-    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z))doc";
+    UNIX timestamp as double (seconds since 1970-01-01T00:00:00Z)
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

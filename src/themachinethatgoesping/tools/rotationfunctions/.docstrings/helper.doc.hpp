@@ -51,7 +51,9 @@ Args:
     radians: return as rad, otherwise as degrees
 
 Returns:
-    heading in rad or degrees)doc";
+    heading in rad or degrees
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_normalize_angles_degrees =
 R"doc(Shift angles into specified angular range: yaw [0°,359.99°], pitch
@@ -65,7 +67,9 @@ Template Args:
 
 Returns:
     std::array<floattype, 3> (Matrix with yaw, pitch and roll value in
-        °))doc";
+    °)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_normalize_angles_rad =
 R"doc(Shift angles into specified angular range: yaw [0,_2PI], pitch [-p/2°,
@@ -79,7 +83,9 @@ Template Args:
 
 Returns:
     std::array<floattype, 3> (Matrix with yaw, pitch and roll value in
-        rad))doc";
+    rad)
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

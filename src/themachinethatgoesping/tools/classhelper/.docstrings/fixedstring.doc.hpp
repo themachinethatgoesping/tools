@@ -41,6 +41,8 @@
 #endif
 
 
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper = R"doc(deduction guide so a FixedString can be deduced from a string literal)doc";
+
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString =
 R"doc(Compile-time fixed-size string usable as a non-type template
 parameter.
@@ -49,25 +51,46 @@ Template Args:
     N: Size of the character buffer including the terminating null
        character.)doc";
 
-static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_2 = R"doc(deduction guide so a FixedString can be deduced from a string literal)doc";
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_FixedString =
+R"doc(Construct from a string literal (copies all N characters incl. the
+trailing null).
+
+Args:
+    str: string literal to copy
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_operator_basic_string_view =
+R"doc(Implicit conversion to std::string_view (without the terminating
+null).
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_operator_le = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_size =
 R"doc(Number of characters, excluding the terminating null character.
 
 Returns:
-    number of characters)doc";
+    number of characters
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_str =
 R"doc(Get the string as a std::string (without the terminating null).
 
 Returns:
-    std::string copy of the characters)doc";
+    std::string copy of the characters
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_sv =
 R"doc(Get the string as a std::string_view (without the terminating null).
 
 Returns:
-    std::string_view referencing the internal buffer)doc";
+    std::string_view referencing the internal buffer
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_classhelper_FixedString_value =
 R"doc(character buffer (public -> structural type), includes the trailing

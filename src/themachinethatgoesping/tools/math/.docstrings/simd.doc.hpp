@@ -41,34 +41,101 @@
 #endif
 
 
-static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch = R"doc(Returning variant: out = fma_dispatch(x, slope, base))doc";
+static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch =
+R"doc(Compute out[i] = x[i] * slope + base  (fused multiply-add)
 
-static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch_2 =
+Uses the best SIMD instruction set available on the current CPU,
+detected at runtime via xsimd::dispatch.  Works even without
+-march=native.
+
+Args:
+    out: Output array, must hold at least ``n`` elements.
+    x: Input array, must hold at least ``n`` elements.
+    slope: Scalar multiplier.
+    base: Scalar addend.
+    n: Number of elements to process.
+
+Template Args:
+    T: Floating-point element type (float or double).
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch_2 = R"doc(Returning variant: out = fma_dispatch(x, slope, base))doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch_3 =
 R"doc(Write into an xtensor view/container: fma_dispatch(view, x, slope,
 base)
 
 Accepts any xtensor expression with contiguous .data() and .size(),
-such as xt::view(tensor, row, xt::all()).)doc";
+such as xt::view(tensor, row, xt::all()).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch_arch =
 R"doc(Return the name of the SIMD architecture selected by fma_dispatch at
-runtime. E.g. "avx2", "sse2", "avx512bw", etc.)doc";
+runtime.
+
+E.g. "avx2", "sse2", "avx512bw", etc.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch_kernel = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_math_fma_dispatch_kernel_operator_call = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_tools_math_fma_xtensor = R"doc(Returning variant: out = fma_xtensor(x, slope, base))doc";
+static const char *mkd_doc_themachinethatgoesping_tools_math_fma_xtensor =
+R"doc(Compute out[i] = x[i] * slope + base  using xt::fma
 
-static const char *mkd_doc_themachinethatgoesping_tools_math_fma_xtensor_2 =
+Wraps xtensor's fma which uses compile-time SIMD (requires
+-march=native for best performance).  Provided for performance
+comparison with fma_dispatch.
+
+Args:
+    out: Output array, must hold at least ``n`` elements.
+    x: Input array, must hold at least ``n`` elements.
+    slope: Scalar multiplier.
+    base: Scalar addend.
+    n: Number of elements to process.
+
+Template Args:
+    T: Floating-point element type (float or double).
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_math_fma_xtensor_2 = R"doc(Returning variant: out = fma_xtensor(x, slope, base))doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_math_fma_xtensor_3 =
 R"doc(Write into an xtensor view/container: fma_xtensor(view, x, slope,
-base))doc";
+base)
 
-static const char *mkd_doc_themachinethatgoesping_tools_math_fmab_dispatch = R"doc(Returning variant: out = fmab_dispatch(x, slope, base_arr))doc";
+)doc";
 
-static const char *mkd_doc_themachinethatgoesping_tools_math_fmab_dispatch_2 =
+static const char *mkd_doc_themachinethatgoesping_tools_math_fmab_dispatch =
+R"doc(Compute out[i] = x[i] * slope + base[i]  (fused multiply-add, array
+base)
+
+Like fma_dispatch but the addend is a per-element array instead of a
+scalar.
+
+Args:
+    out: Output array, must hold at least ``n`` elements.
+    x: Input array, must hold at least ``n`` elements.
+    slope: Scalar multiplier.
+    base: Per-element addend array, must hold at least ``n`` elements.
+    n: Number of elements to process.
+
+Template Args:
+    T: Floating-point element type (float or double).
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_math_fmab_dispatch_2 = R"doc(Returning variant: out = fmab_dispatch(x, slope, base_arr))doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_math_fmab_dispatch_3 =
 R"doc(Write into an xtensor view/container: fmab_dispatch(view, x, slope,
-base_arr))doc";
+base_arr)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_math_fmab_dispatch_kernel = R"doc()doc";
 

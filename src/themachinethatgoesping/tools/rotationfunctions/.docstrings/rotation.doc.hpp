@@ -63,6 +63,10 @@ Template Args:
     t_float: floating point type of the quaternion coefficients (float
              or double).)doc";
 
+static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_3 = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_Rotation = R"doc(Construct an identity rotation (no rotation).)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_Rotation_2 =
@@ -71,7 +75,9 @@ R"doc(Construct a Rotation from yaw, pitch and roll (implicit).
 Args:
     ypr: array containing {yaw, pitch, roll}.
     input_in_degrees: if true (default) yaw/pitch/roll are in degrees,
-                      otherwise radians.)doc";
+                      otherwise radians.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_Rotation_3 =
 R"doc(Construct a Rotation from yaw, pitch and roll.
@@ -83,7 +89,9 @@ Args:
     roll: rotation around x (forward) [deg or rad], positive = port
           up.
     input_in_degrees: if true (default) yaw/pitch/roll are in degrees,
-                      otherwise radians.)doc";
+                      otherwise radians.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_Rotation_4 =
 R"doc(Construct a Rotation from an Eigen quaternion (implicit, normalized).
@@ -92,17 +100,21 @@ This makes every function that returns an Eigen::Quaternion (e.g.
 rotationfunctions::quaternion_from_ypr) usable to build a Rotation.
 
 Args:
-    quaternion: Eigen quaternion; a copy is stored and normalized.)doc";
+    quaternion: Eigen quaternion; a copy is stored and normalized.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_binary_hash =
 R"doc(compute a 64 bit hash of the object using xxhash and the       \
 to_binary function. This  function is called binary because the
-\ to_binary  function of the object is used)doc";
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     check_buffer_is_read_completely: variable for interface
                                      compatibility, does not do    \
@@ -111,7 +123,9 @@ Args:
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_quaternion =
 R"doc(Build a Rotation from raw quaternion coefficients (w, x, y, z).
@@ -123,10 +137,13 @@ Args:
     z: k coefficient.
 
 Returns:
-    normalized Rotation.)doc";
+    normalized Rotation.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_rpy =
 R"doc(Build a Rotation from roll, pitch and yaw.
+
 Args:
     roll: rotation around x (forward) [deg or rad].
     pitch: rotation around y (starboard) [deg or rad].
@@ -135,28 +152,37 @@ Args:
                       radians.
 
 Returns:
-    normalized Rotation.)doc";
+    normalized Rotation.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_rpy_2 =
 R"doc(Build a Rotation from a {roll, pitch, yaw} array.
+
 Args:
     rpy: array containing {roll, pitch, yaw}.
     input_in_degrees: if true (default) inputs are degrees, otherwise
                       radians.
 
 Returns:
-    normalized Rotation.)doc";
+    normalized Rotation.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_stream =
 R"doc(Read a Rotation from a binary stream (4 coefficients w, x, y, z).
+
 Args:
     is: input stream.
 
 Returns:
-    the read Rotation.)doc";
+    the read Rotation.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_ypr =
 R"doc(Build a Rotation from yaw, pitch and roll.
+
 Args:
     yaw: rotation around z (down) [deg or rad].
     pitch: rotation around y (starboard) [deg or rad].
@@ -165,22 +191,28 @@ Args:
                       radians.
 
 Returns:
-    normalized Rotation.)doc";
+    normalized Rotation.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_from_ypr_2 =
 R"doc(Build a Rotation from a {yaw, pitch, roll} array.
+
 Args:
     ypr: array containing {yaw, pitch, roll}.
     input_in_degrees: if true (default) inputs are degrees, otherwise
                       radians.
 
 Returns:
-    normalized Rotation.)doc";
+    normalized Rotation.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_info_string =
 R"doc(                                                                                           \
 return an info string using the class __printer__ object
 \
+
 Args:
     float_precision: number of digits for floating point values
                      \
@@ -189,68 +221,85 @@ Args:
 
 Returns:
     std::string
-        \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_operator_eq =
 R"doc(Two rotations are equal if their quaternions describe the same
-orientation (q == -q).)doc";
+orientation (q == -q).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_operator_mul =
 R"doc(Compose two rotations (quaternion product); the result is a Rotation.
 
 The product of two normalized quaternions is already normalized, so
-(unlike an
-Eigen::Quaternion product that is then converted back) no re-
-      normalization is done.
+(unlike an Eigen::Quaternion product that is then converted back) no
+re-normalization is done.
+
 Args:
     other: the rotation applied after this one.
 
 Returns:
-    the combined rotation (this * other).)doc";
+    the combined rotation (this * other).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_operator_ne = R"doc(Inequality (negation of operator==).)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_print =
 R"doc(                                                                                           \
 print the object information to the given outpustream
-\
-                                                                                            \
+\ \
+
 Args:
     os: output stream, e.g. file stream or std::out or std::cerr
         \
     float_precision: number of digits for floating point values
                      \
     superscript_exponents: print exponents in superscript
-                           \)doc";
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_rotate =
 R"doc(Rotate a single 3D vector by this rotation.
+
 Args:
     x: x component (forward).
     y: y component (starboard).
     z: z component (down).
 
 Returns:
-    the rotated {x, y, z} vector.)doc";
+    the rotated {x, y, z} vector.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_rotate_2 =
 R"doc(Rotate a single 3D vector by this rotation.
+
 Args:
     xyz: the {x, y, z} vector to rotate.
 
 Returns:
-    the rotated {x, y, z} vector.)doc";
+    the rotated {x, y, z} vector.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_rotate_3 =
 R"doc(Rotate (compose with) another rotation: apply this rotation to
 ``rotation.``
+
 Args:
     rotation: the rotation to be rotated.
 
 Returns:
-    the combined rotation (this * rotation).)doc";
+    the combined rotation (this * rotation).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_rotate_4 =
 R"doc(Rotate a batch of 3D vectors by this rotation (vectorized).
@@ -265,47 +314,63 @@ Returns:
     [n, 3] tensor of rotated row vectors.
 
 Raises:
-    std::invalid_argument: if the second dimension is not 3.)doc";
+    std::invalid_argument: if the second dimension is not 3.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_rpy =
 R"doc(Extract roll, pitch and yaw from the rotation.
+
 Args:
     output_in_degrees: if true (default) the output is in degrees,
                        otherwise radians.
 
 Returns:
-    array containing {roll, pitch, yaw}.)doc";
+    array containing {roll, pitch, yaw}.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_to_binary =
 R"doc(convert object to vector of bytes
-\
-                                                                                            \
+\ \
+
 Args:
     resize_buffer: variable for interface compatibility, does not do
                    anything             \ \
 
 Returns:
     vector of bytes
-    \)doc";
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_to_stream =
 R"doc(Write the Rotation to a binary stream (4 coefficients w, x, y, z).
+
 Args:
-    os: output stream.)doc";
+    os: output stream.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_wxyz =
 R"doc(Get the raw quaternion coefficients as {w, x, y, z}.
+
 Returns:
-    array containing {w, x, y, z}.)doc";
+    array containing {w, x, y, z}.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_rotationfunctions_Rotation_ypr =
 R"doc(Extract yaw, pitch and roll from the rotation.
+
 Args:
     output_in_degrees: if true (default) the output is in degrees,
                        otherwise radians.
 
 Returns:
-    array containing {yaw, pitch, roll}.)doc";
+    array containing {yaw, pitch, roll}.
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

@@ -41,6 +41,125 @@
 #endif
 
 
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_Option = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_Option_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_Option_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_count = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_from_stream = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_names = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_T0 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_basic_string = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_bool = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_eq_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_eq_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_eq_4 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_operator_std_underlying_type_type = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_set = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_set_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_set_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_to_stream = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_type_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_underlying_values = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_value = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_tools_classhelper_Option_values = R"doc()doc";
+
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop
 #endif

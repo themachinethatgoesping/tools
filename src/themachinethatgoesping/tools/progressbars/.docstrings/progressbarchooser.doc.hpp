@@ -56,7 +56,9 @@ static const char *mkd_doc_themachinethatgoesping_tools_progressbars_ProgressBar
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_ProgressBarChooser_operator_call =
 R"doc(This is the visitor function that implicitly converts t_ProgressBar to
-I_ProgressBar (the common interface))doc";
+I_ProgressBar (the common interface)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_t_BuiltInProgressBar = R"doc()doc";
 

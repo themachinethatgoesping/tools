@@ -45,22 +45,16 @@ static const char *mkd_doc_themachinethatgoesping_tools_helper_isviewstream =
 R"doc(A std::stringstream analog for string_view. Implements a string_view-
 based input stream based on stackoverflow discussions.
 
+Warning:
+    isviewstream does not own memory. If the lifetime of the string
+    ends before this stream, reading from it invokes undefined
+    behavior.
 
+See also:
+    https://stackoverflow.com/a/13059195
 
-$.. warning::
-
-isviewstream does not own memory. If the lifetime of the string ends
-before this stream, reading from it invokes undefined behavior.
-
-
-$See also:
-
-https://stackoverflow.com/a/13059195
-
-
-$See also:
-
-https://stackoverflow.com/a/46069245)doc";
+See also:
+    https://stackoverflow.com/a/46069245)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_isviewstream_isviewstream = R"doc()doc";
 
@@ -69,22 +63,15 @@ R"doc(string_view-compatible buffer for reading read-only characters from
 memory. Implements a buffer based on stackoverflow discussions.
 Written to be used via isviewstream.
 
+Warning:
+    sviewbuf does not own memory. If the lifetime of the string ends
+    before this buffer, reading from it invokes undefined behavior.
 
+See also:
+    https://stackoverflow.com/a/13059195
 
-$.. warning::
-
-sviewbuf does not own memory. If the lifetime of the string ends
-before this buffer, reading from it invokes undefined behavior.
-
-
-$See also:
-
-https://stackoverflow.com/a/13059195
-
-
-$See also:
-
-https://stackoverflow.com/a/46069245)doc";
+See also:
+    https://stackoverflow.com/a/46069245)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_helper_sviewbuf_seekoff = R"doc()doc";
 

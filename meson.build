@@ -97,6 +97,14 @@ indicators_dep = dependency('indicators', static: true)
 #magic_enum (for enum reflection)
 magic_enum_dep = dependency('magic_enum')
 tools_compile_args += '-DMAGIC_ENUM_ENABLE_HASH' #reduce complexity of enum_name and enum_switch at the price of increased memory and compilation time
+tools_compile_args += '-DMAGIC_ENUM_USE_FMT_HEADER' # Use the fmt header for formatting support
+# magic_enum 0.10.0 hard-errors on enum values outside the reflection scan range (-128..127 by
+# default), whereas 0.9.x silently skipped them. Several enums intentionally carry out-of-range
+# values (e.g. kongsbergall t_DetectionType invalid-detection flags >= 0x80, gsf
+# t_GSFDatagramIdentifier::unspecified == UINT32_MAX sentinel). Keep the 0.9.x behaviour of
+# ignoring out-of-range values instead of failing to compile. This must match in every TU, so it
+# is set here and propagated to all consumers via tools_dep's compile_args.
+tools_compile_args += '-DMAGIC_ENUM_NO_CHECK_OUT_OF_RANGE'
 
 #xtensor (for numpy array support)
 #xtensor_dep = dependency('xtensor', version: '==0.27.1.themachinethatgoesping', static: true, default_options: ['xsimd=enabled']).as_system('system')

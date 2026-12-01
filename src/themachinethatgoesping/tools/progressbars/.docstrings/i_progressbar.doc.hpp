@@ -43,9 +43,12 @@
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar =
 R"doc(This is a generic (abstract) class for progress bars.
+
 Usage: call init() and close() to initialize and finalize the progress
        bar.
+
 Then call set_progress() or tick() to update the progress bar.
+
 set_postfix() can be used to set a postfix message.
 
 Note: Functions the set_progress and tick functions can significantly
@@ -59,13 +62,17 @@ static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressB
 R"doc(Finalize the progressbar
 
 Args:
-    msg: A message that can be appended as postfix)doc";
+    msg: A message that can be appended as postfix
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar_current =
 R"doc(Get the current progress state
 
 Returns:
-    progress state)doc";
+    progress state
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar_init =
 R"doc(Initialize a new progressbar within the given range
@@ -73,7 +80,9 @@ R"doc(Initialize a new progressbar within the given range
 Args:
     first: lowest number in the range (typically 0.0)
     last: highest number in the range (typically 100.0)
-    process_name: Name of the progress)doc";
+    process_name: Name of the progress
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar_is_initialized = R"doc()doc";
 
@@ -81,27 +90,37 @@ static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressB
 R"doc(Append a postfix message to the progressbar
 
 Args:
-    postfix: postfix message)doc";
+    postfix: postfix message
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar_set_prefix =
 R"doc(Append a prefix message to the progressbar
 
 Args:
-    prefix: prefix message)doc";
+    prefix: prefix message
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar_set_progress =
-R"doc(Set the progress state to the given value. Note some implementations
-may require the new_progress to be higher than the current progress!
+R"doc(Set the progress state to the given value.
+
+Note some implementations may require the new_progress to be higher
+than the current progress!
 
 Args:
     new_progress: New progress state (within the given first/last
-                  range))doc";
+                  range)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_tools_progressbars_I_ProgressBar_tick =
 R"doc(Increment the progress state by the given amount
 
 Args:
-    increment: Number of steps to increment the progress by)doc";
+    increment: Number of steps to increment the progress by
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop
