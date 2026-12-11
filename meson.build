@@ -40,9 +40,9 @@ tools_compile_args = [
 if meson.get_compiler('cpp').get_id() == 'gcc'
   # require minimum gcc version 14
   gcc_version = meson.get_compiler('cpp').version()
-  if not gcc_version.version_compare('>=14.0')
+  if not gcc_version.version_compare('>=15.0')
     error(
-      'GCC version 14.0 or newer is required for building the tools module. Found version '
+      'GCC version 15.0 or newer is required for building the tools module. Found version '
       + gcc_version,
     )
   endif
@@ -144,17 +144,17 @@ if get_option('build_pythonmodule').enabled()
   # -- numpy (necessary for xtensor_python) --
   #numpy (copied from https://github.com/mesonbuild/meson/issues/9598)
   # NumPy include directory - needed in all submodules
-  py3 = find_program('python3', 'python')
-  incdir_numpy = run_command(
-    py3,
-    [
-      '-c', 'import os; os.chdir(".."); import numpy; print(numpy.get_include())',
-    ],
-    check: true,
-  ).stdout().strip()
+  # py3 = find_program('python3', 'python')
+  # incdir_numpy = run_command(
+  #   py3,
+  #   [
+  #     '-c', 'import os; os.chdir(".."); import numpy; print(numpy.get_include())',
+  #   ],
+  #   check: true,
+  # ).stdout().strip()
 
-  inc_np = include_directories(incdir_numpy)
-  numpy_dep = declare_dependency(include_directories: inc_np)
+  # inc_np = include_directories(incdir_numpy)
+  # numpy_dep = declare_dependency(include_directories: inc_np)
 
   # set path where to install sources (pythonpath/site-packages/projectnamespace)
   message(

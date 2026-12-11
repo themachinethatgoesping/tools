@@ -74,8 +74,7 @@ tools_nanobind_dep = declare_dependency(
                 nanobind_dep,
                 python3_dep.partial_dependency(compile_args : true, includes : true),
                 xtensor_python_dep, 
-                xtensor_dep,
-                numpy_dep
+                xtensor_dep
   ],
   #link_with : [tools_nanobind_lib],
   compile_args : ['-D_USE_MATH_DEFINES'],

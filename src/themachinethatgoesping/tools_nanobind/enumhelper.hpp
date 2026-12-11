@@ -131,7 +131,26 @@ void make_option_class(nanobind::module_& m, const std::string& name)
     using t_enum       = typename T_OPTION::t_enum;
     using t_underlying = typename T_OPTION::t_underlying;
 
-    static auto enum_class =
+    // A given C++ option type can be registered with nanobind only once, yet
+    // make_option_class<T_OPTION>() may be invoked from several translation units of
+    // the same module (e.g. o_sensor_format from multiple kmall datagram bindings).
+    // Register it exactly once (first caller wins); later calls are no-ops.
+    //
+    // The guard is deliberately a trivially-destructible `static bool`. A
+    // `static nb::class_` (as used previously) instead keeps the Python type object
+    // alive until C++ static destruction at interpreter exit, where its destructor
+    // performs a Py_DECREF *after* Python has finalized and detached the thread
+    // state. On Python >= 3.15 that trips nanobind's GIL assertion ("...change the
+    // reference count ... while the GIL was not held!") and aborts the process
+    // (SIGABRT) during `import` / stub generation. The local `enum_class` below is
+    // destroyed at function return while the GIL is still held (safe); the
+    // registered type stays alive because the owning module holds a reference.
+    static bool registered = false;
+    if (registered)
+        return;
+    registered = true;
+
+    auto enum_class =
         nb::class_<T_OPTION>(
             m,
             name.c_str(),

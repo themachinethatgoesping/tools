@@ -1,4 +1,4 @@
-//sourcehash: ee826bdbdd329303461654dcedf29a29900f63d4222d54ed14d4833b76391814
+//sourcehash: b8322fb3a4672537706a492e6de2ca777e1ec9f3c27ae037ecc15d920a794dde
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,29 +41,25 @@
 #endif
 
 
-static const char *mkd_doc_pytensor_xtensor_caster_impl = R"doc()doc";
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl = R"doc()doc";
 
-static const char *mkd_doc_pytensor_xtensor_caster_impl_NB_TYPE_CASTER = R"doc()doc";
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_can_cast = R"doc()doc";
 
-static const char *mkd_doc_type_caster = R"doc()doc";
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_from_cpp = R"doc()doc";
 
-static const char *mkd_doc_xt_detail_is_crtp_base_of_impl = R"doc()doc";
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_from_cpp_2 = R"doc()doc";
 
-static const char *mkd_doc_xt_detail_select_xfunction_expression = R"doc()doc";
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_from_python = R"doc()doc";
+
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_operator_T0 = R"doc()doc";
+
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_operator_T0_2 = R"doc()doc";
+
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_operator_T0_3 = R"doc()doc";
+
+static const char *mkd_doc_nanobind_detail_pytensor_xtensor_caster_impl_value = R"doc()doc";
 
 static const char *mkd_doc_xt_extension_nanobind_expression_base = R"doc()doc";
-
-static const char *mkd_doc_xt_extension_xbroadcast_base_impl = R"doc()doc";
-
-static const char *mkd_doc_xt_extension_xfunction_base_impl = R"doc()doc";
-
-static const char *mkd_doc_xt_extension_xindex_view_base_impl = R"doc()doc";
-
-static const char *mkd_doc_xt_extension_xreducer_base_impl = R"doc()doc";
-
-static const char *mkd_doc_xt_extension_xview_base_impl = R"doc()doc";
-
-static const char *mkd_doc_xt_has_assign_conversion = R"doc()doc";
 
 static const char *mkd_doc_xt_index_view = R"doc()doc";
 
@@ -93,13 +89,43 @@ static const char *mkd_doc_xt_nanobind_detail_pytensor_index_view_pytensor_index
 
 static const char *mkd_doc_xt_nanobind_pytensor = R"doc()doc";
 
+static const char *mkd_doc_xt_nanobind_pytensor_adopt_xtensor_container = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_assign_expression = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_bind = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_bind_2 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_compute_shape = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_compute_strides = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_deduce_layout = R"doc()doc";
+
 static const char *mkd_doc_xt_nanobind_pytensor_expression_tag = R"doc()doc";
 
 static const char *mkd_doc_xt_nanobind_pytensor_from_shape = R"doc()doc";
 
+static const char *mkd_doc_xt_nanobind_pytensor_from_shape_2 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_is_valid = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_m_array = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_ndarray = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_ndarray_2 = R"doc()doc";
+
 static const char *mkd_doc_xt_nanobind_pytensor_operator_assign = R"doc()doc";
 
 static const char *mkd_doc_xt_nanobind_pytensor_operator_assign_2 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_operator_assign_3 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_operator_assign_4 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_operator_assign_5 = R"doc()doc";
 
 static const char *mkd_doc_xt_nanobind_pytensor_pytensor = R"doc()doc";
 
@@ -107,15 +133,25 @@ static const char *mkd_doc_xt_nanobind_pytensor_pytensor_2 = R"doc()doc";
 
 static const char *mkd_doc_xt_nanobind_pytensor_pytensor_3 = R"doc()doc";
 
-static const char *mkd_doc_xt_nanobind_pytensor_scalar_type = R"doc()doc";
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_4 = R"doc()doc";
 
-static const char *mkd_doc_xt_temporary_type_from_tag = R"doc()doc";
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_5 = R"doc()doc";
 
-static const char *mkd_doc_xt_xcontainer_inner_types = R"doc()doc";
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_6 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_7 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_8 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_9 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_pytensor_10 = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_reset_from_ndarray = R"doc()doc";
+
+static const char *mkd_doc_xt_nanobind_pytensor_reset_from_ndarray_2 = R"doc()doc";
 
 static const char *mkd_doc_xt_xexpression_assigner_base = R"doc()doc";
-
-static const char *mkd_doc_xt_xiterable_inner_types = R"doc()doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

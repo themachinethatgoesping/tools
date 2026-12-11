@@ -1033,7 +1033,18 @@ NAMESPACE_BEGIN(detail)
         {
             try
             {
-                static ::nanobind::object numpy_module = ::nanobind::module_::import_("numpy");
+                // Cache the numpy module for the process lifetime, but hold it as an
+                // intentionally *leaked* borrowed handle (release() -> the reference is
+                // never Py_DECREF'd). A function-local `static nb::object` would instead
+                // be destroyed during C++ static teardown at interpreter exit, i.e. AFTER
+                // Python has finalized and detached the thread state. The resulting
+                // Py_DECREF then trips nanobind's GIL assertion ("...GIL was not held!")
+                // and aborts the process (SIGABRT) - notably on Python >= 3.15, which no
+                // longer keeps a thread state attached at that point. The numpy module
+                // outlives every conversion, so leaking a single reference is harmless and
+                // preserves the one-time-import caching.
+                static const ::nanobind::handle numpy_module =
+                    ::nanobind::module_::import_("numpy").release();
                 ::nanobind::object array_object;
 
                 if (::nanobind::hasattr(src, "to_numpy"))
