@@ -47,7 +47,7 @@ jobs:
           -Dbuild_tests=enabled \
           -Dbuild_pythonmodule=disabled \
           -Dunity=on \
-          -Dunity_size=9999999
+          -Dunity_size=9999999 -Dlto_cache=false
     
     - name: compile project
       run: meson compile -C builddir/
@@ -100,7 +100,7 @@ jobs:
           -Dunity=on \
           -Dunity_size=9999999 \
           -Dpython.install_env=auto \
-          -Dprefix=/usr
+          -Dprefix=/usr -Dlto_cache=false
     
     - name: compile project
       run: meson compile -C builddir/
